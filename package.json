@@ -1,0 +1,21 @@
+{
+  "name": "discord-bot-prefix-ban-kick-timeout",
+  "version": "1.0.0",
+  "description": "Discord moderation bot with custom prefix, ban, kick, and timeout commands",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "moderation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5"
+  }
+}
